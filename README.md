@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abdelrahman Yassien — Digital Verification Engineer</h1>
 <p align="center">
-  <em>Turning logic into trust — one assertion at a time</em><br>
+  <em>Fun stuff</em><br>
   <img src="https://img.shields.io/badge/SystemVerilog-581845?style=flat-square&logo=verilog">
   <img src="https://img.shields.io/badge/Verilog-900C3F?style=flat-square&logo=verilog">
   <img src="https://img.shields.io/badge/VHDL-C70039?style=flat-square&logo=verilog">
